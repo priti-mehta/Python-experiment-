@@ -1,4 +1,0 @@
-Topic: CSV Data Analysis
-Audience: Students
-Task: Calculate average of a column
-Requirements: Use pandas

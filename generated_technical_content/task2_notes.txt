@@ -1,4 +1,0 @@
-Topic: Temperature Conversion
-Audience: Beginners
-Task: Convert Celsius to Fahrenheit
-Requirements: Use formula
