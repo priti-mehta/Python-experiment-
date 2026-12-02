@@ -1,0 +1,4 @@
+Topic: Password Validation
+Audience: Students
+Task: Check password strength
+Requirements: Check uppercase, lowercase, digit, special character

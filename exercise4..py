@@ -7,7 +7,7 @@ students = [
     {"RollNo": "103", "Name": "Chitra", "Department": "ECE", "Mark": 78}
 ]
 
-# Tuple example
+# Tuple examplev
 course = ("Python", 4)
 print("Course Tuple:", course)
 
